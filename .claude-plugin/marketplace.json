@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "career-desk",
+  "description": "Approval-gated LinkedIn DM watch and daily job scout for Claude",
+  "owner": {
+    "name": "Nikhilesh Waghmare",
+    "url": "https://github.com/Nik-lesh"
+  },
+  "plugins": [
+    {
+      "name": "career-desk",
+      "description": "LinkedIn DM watch with drafted replies and an evening brief, plus a daily job scout with assisted applying. Claude drafts, you send.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

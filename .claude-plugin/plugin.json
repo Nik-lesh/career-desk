@@ -1,0 +1,20 @@
+{
+  "name": "career-desk",
+  "description": "Two approval-gated Claude skills: a LinkedIn DM watch that drafts replies to new messages, and a daily job scout that ranks new roles and fills applications up to the Submit button. Claude drafts and fills, you send and submit.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nikhilesh Waghmare",
+    "url": "https://github.com/Nik-lesh"
+  },
+  "repository": "https://github.com/Nik-lesh/career-desk",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "dm",
+    "jobs",
+    "job-search",
+    "applications",
+    "scheduled-tasks",
+    "claude-in-chrome"
+  ]
+}
