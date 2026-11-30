@@ -110,7 +110,7 @@ Reply send 1, send all, or edit a draft here. Nothing goes out until you say so.
 
 ## Credits
 
-Built by [Nikhilesh Waghmare](https://github.com/Nik-lesh) while growing [Doptyn](https://doptyn.com), a fitness social app.
+Built by [Nikhilesh Waghmare](https://github.com/Nik-lesh).
 
 ## License
 
